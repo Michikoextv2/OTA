@@ -2,14 +2,18 @@
   "response": [
     {
       "maintainer": "F O X E S K Y",
+      "oem": "Xiaomi",
       "device": "surya",
-      "filename": "Lunaris-AOSP-surya-Community-3.13-GMS-2026112203.zip",
-      "download": "https://sourceforge.net/projects/foxlabs-ota/files/AOSP/Lunaris-AOSP-surya-Community-3.13-GMS-2026112203.zip/download",
-      "timestamp": 1795318526,
-      "md5": "111947f870b192f910fad33cca868619",
-      "sha256": "1785c14b130a59c50b74fe395639a0489b4d75a7466fb830b6bffc1cefa3059d",
-      "size": 3291287938,
-      "version": "3.13"
+      "filename": "Lunaris-AOSP-surya-Community-3.14-GMS-2026121202.zip",
+      "download": "https://sourceforge.net/projects/foxlabs-ota/files/AOSP/Lunaris-AOSP-surya-Community-3.14-GMS-2026121202.zip/download",
+      "timestamp": 1797041784,
+      "md5": "cefe88ba05dbec63330c94ed72f2cca3",
+      "sha256": "1fa5bb1b5765b10fde72e07ecac00238da2b0762340502f703642d7d3ed5def3",
+      "size": 3078728832,
+      "version": "3.14",
+      "os_patch_level": "2026-12-01",
+      "os_sdk_level": 36,
+      "buildtype": "GMS"
     }
   ]
 }
