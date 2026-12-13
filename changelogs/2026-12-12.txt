@@ -1,0 +1,36 @@
+This is Unofficial Build
+To keep Community Alive in POCO X3 NFC Surya/Karna
+
+====================================
+- Firmware is now pre-included.
+- Use TWRP / OrangeFox recovery.
+- Always dirty flash at your own risk. If your device bootloops, revert to an older build that boots.
+====================================
+
+====================================
+- Device
+====================================
+
+surya: add banner about phone
+surya: enbale blur support
+surya: display: Set debug.sf.auto_latch_unsignaled to 0
+surya: Disable frame rate override feature
+surya: enable zram writeback
+surya: Enable DM file pre-opting to reduce first boot time
+surya: disable avoid_gfx hardware accelaration
+surya: Disable phantom processing by default
+surya: powerhint: Boost GPU when EXPENSIVE_RENDERING hints are parsed
+surya: overlay: Disable high performance transitions
+Revert "surya: power: Decrease launch boost to 3sec"
+surya: powerhint: Remove audio hints
+surya: powerhint: Remove unused nodes & hints
+surya: powerhint: Don't restrict CPU idle levels
+surya: powerhint: Let CPUBW idle to 2288
+surya: powerhint: Remove EnergyAware node
+surya: Silence hwcomposer and HWUI logspam
+
+===================================
+- Kernel
+===================================
+Always build with ksu multimanager support ( update uapi 7)
+Always build & implement nomount
