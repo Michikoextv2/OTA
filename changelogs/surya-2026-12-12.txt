@@ -1,0 +1,41 @@
+This is Unofficial Build
+To keep Community Alive in POCO X3 NFC Surya/Karna
+
+==============================
+- Firmware is now pre-included.
+- Use TWRP / OrangeFox recovery.
+- Always dirty flash at your own risk. If your device bootloops, revert to an older build that boots.
+==============================
+
+==============================
+- Device
+==============================
+
+surya: lunaris: add indonesian strings for singularity
+surya: lunaris: add indonesian strings for lockstyles
+surya: lunaris: add indonesian strings for systemui
+surya: lunaris: add indonesian strings for system engine
+surya: lunaris: add indonesian strings for launcher3
+surya: wire Indonesian string overlays into RRO packages
+surya: tune LMK, phantom processes and rendering properties
+surya: drop obsolete unbuilt overlay string paths
+surya: lunaris: add indonesian strings for settings
+surya: lunaris: add indonesian strings for launcher3
+surya: lunaris: add indonesian strings for lockstyles
+surya: lunaris: add indonesian strings for sandbox
+surya: lunaris: add indonesian strings for omnijaws
+surya: drop max_frame_buffer_acquired_buffers property
+surya: apply string patch russian
+Launcher3: Improve default launcher
+Luncher3: default Unlock reveal animation to false
+
+==============================
+- Kernel
+==============================
+Always build with ksu multimanager support
+Always build & implement nomount
+
+# Give it some time to settle in & enjoy.
+
+
+
