@@ -1,0 +1,33 @@
+This is Unofficial Build
+To keep Community Alive in POCO X3 NFC Surya/Karna
+
+#=================================================#
+- Firmware is now pre-included.
+- Use TWRP / OrangeFox recovery.
+- Always dirty flash at your own risk. If your device bootloops, revert to an older build that boots.
+#=================================================#
+
+surya: update @ArrowOS
+surya: perf: Import GameOptimizationFeature
+surya: Allow games to use 120fps
+surya: overlay: Reduce blur radius for Pixel Launcher
+surya: audio: Nuke Spatial Audio from BT SCO
+surya: audio: Sync with Spatial Audio
+surya: Do not prefer hw codecs in thumbnail previews
+surya: selinux: Resolve mediacodec denials
+surya: Include Sony Dolby Atmos
+surya: Build DSPVolumeSynchronizer 
+Revert "surya: Remove unneeded packages during build"
+surya: Silence hwcomposer and HWUI logspam
+surya: Disable AudioFX
+surya: Update work durations from taro
+Revert "surya: Import dolby from Magisk module"
+Revert "surya: sepolicy: Add SEPolicy rules for Dolby"
+Revert "surya: Add dolby properties"
+surya: Introduce LunarisDolby backport A13
+surya: Remove packages duckduckgo browser
+surya: Compile kernel without gcc
+surya: Set product ota vintf to false
+surya: Set security vendor to platform
+Always build kernel with multimanager latest support, use manager normal not spoofed
+Always implement nomount latest
