@@ -1,0 +1,4 @@
+crDroid 13.2 - surya
+- Build unofficial oleh Foxxesky
+- Android 17 (API 37)
+- Security patch: 2026-12-01
