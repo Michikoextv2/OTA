@@ -1,0 +1,29 @@
+This is Unofficial Build
+To keep Community Alive in POCO X3 NFC Surya/Karna
+
+==============================
+- Firmware is now pre-included.
+- Use TWRP / OrangeFox recovery.
+- Always dirty flash at your own risk. If your device bootloops, revert to an older build that boots.
+==============================
+
+==============================
+- Device
+==============================
+
+surya: audio: register misoundfx and vendor props
+surya: sepolicy: allow audioserver misound props
+revert surya: Update work durations from taro
+surya: restore default SF frame pacing and backpressure
+surya: Enable display smooth motion
+Launcher3: adjust misc etc
+Introduce DolbyUI & MiSound ( Experimental )
+Revert "dolby: package 32-bit misoundfx library"
+
+==============================
+- Kernel
+==============================
+Always build with ksu multimanager support
+Always build & implement nomount
+
+# Give it some time to settle in & enjoy.
