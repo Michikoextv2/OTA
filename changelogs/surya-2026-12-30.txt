@@ -1,0 +1,39 @@
+This is Unofficial Build
+To keep Community Alive in POCO X3 NFC Surya/Karna
+
+==============================
+- Firmware is now pre-included.
+- Use TWRP / OrangeFox recovery.
+- Always dirty flash at your own risk. If your device bootloops, revert to an older build that boots.
+==============================
+
+==============================
+- Device
+==============================
+
+surya: sepolicy: Fix OTA updates with encrypted f2fs
+Updater: Point changelog to unofficial OTA repo (auto-pick latest dated changelog)
+Updater: Sync with unofficial OTA feed
+
+==============================
+- SystemUI & Apps
+==============================
+
+SystemUI: Add expanded lockscreen media player and press wave animation
+SystemUI: Add Reveal panel animation to Modular QS and landscape QS spacing
+SystemUI: Add 3-in-1 status extra info widgets and iOS Duo status bar icon styles
+SystemUI: LunarisBar: Fix morph popup lingering, trailing media icon clipping, timer stop and weather alerts
+SystemUI: Fix lockscreen media prev/next requiring two taps and Oxygen QS header clock disappearing
+Launcher3: Add now playing card to hotseat music chip and Vietnamese translations
+Launcher3: Set default app animation speed to medium and adjust overscroll stiffness
+Dialer: Add expressive post-call summary, quick action sheet and One UI 9 / ColorOS 17 / NOS-Redesign call screen styles
+Messaging: Add pinned conversations, unknown sender banner, one-tap Copy OTP and auto-delete OTPs after 24 hours
+Settings: Add motion cues settings activity
+
+==============================
+- Kernel
+==============================
+Always build with ksu multimanager support
+Always build & implement nomount
+
+# Give it some time to settle in & enjoy.
